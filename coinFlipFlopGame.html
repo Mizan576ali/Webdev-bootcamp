@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toss</title>
+</head>
+<body>
+    <h1>Let's get started the coin flip-flop game </h1>
+
+
+    <script>
+        const randomNo=Math.random();
+        let compGuess='';
+        let myGuess=prompt('tell your guess(Head/Tail)!');
+
+        if(randomNo<=.5){
+            compGuess='Head';
+        }
+        else{
+            compGuess='Tail';
+        
+        }
+        console.log('random no is: '+randomNo);
+        console.log('Computer GUess is: '+compGuess);
+        console.log(myGuess===compGuess?'Hurrey!,u won the toss!':'u have lost the toss!');
+
+    </script>
+    
+</body>
+</html>

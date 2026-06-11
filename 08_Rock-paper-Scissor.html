@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper scissor</title>
+</head>
+
+<body>
+    <h1>Let's play game!</h1>
+    <button onclick="
+    
+    finalResult('Rock');
+
+    
+    ">Rock</button>
+    <button onclick="
+    finalResult('Paper');
+
+    ">Paper</button>
+    <button onclick="finalResult('Scissor');
+    
+    
+    ">Scissor</button>
+    <button onclick="
+    Win=0;
+    Loss=0;
+    Tie=0;
+    console.log('Score is reset ,play again!');
+    ">
+        Reset Score
+    </button>
+
+    <script>
+        let Win = 0;
+        let Loss = 0;
+        let Tie = 0;
+
+        function computerGuess() {
+            const randomNo = Math.random();
+            let compGuess = '';
+            console.log(randomNo);
+
+            if (randomNo < 1 / 3) {
+                compGuess = 'Rock';
+            }
+            else if (randomNo >= 1 / 3 && randomNo < 2 / 3) {
+                compGuess = 'Paper';
+            }
+            else {
+                compGuess = 'Scissor';
+            }
+            return compGuess;
+        }
+
+        function finalResult(playerPick) {
+            let ans = '';
+            const compPick = computerGuess();
+
+            if (playerPick === 'Rock') {
+                if (compPick === 'Rock') {
+                    ans = 'Tie';
+                    Tie++;
+                }
+                else if (compPick === 'Paper') {
+                    ans = 'Lose';
+                    Loss++;
+
+                }
+                else {
+                    ans = 'Won';
+                    Win++;
+                }
+
+            }
+            else if (playerPick === 'Paper') {
+                if (compPick === 'Rock') {
+                    ans = 'Won';
+                    Win++;
+                }
+                else if (compPick === 'Paper') {
+                    ans = 'Tie';
+                    Tie++;
+                }
+                else {
+                    ans='Loss';
+                    Loss++;
+                }
+            }
+            else {
+                if (compPick === 'Rock') {
+                    ans = 'Loss';
+                    Loss++;
+                }
+                else if (compPick === 'Paper') {
+                    ans='Win';
+                    Win++;
+                }
+                else {
+                    ans='Loss';
+                    Loss++;
+                }
+            }
+
+            alert(`U picked ${playerPick}. Computer picked ${compPick}. ${ans}.
+${Win} Win ${Loss} Loss ${Tie} Tie`);
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        .calculator{
+            display: grid;
+            /* text-align: center; */
+           grid-template-columns: repeat(1,1fr);
+            gap:10px;
+            margin: 10px auto;
+            padding: 10px;
+            /* border: 2px solid rgb(80, 43, 137); */
+            max-width: fit-content;
+        }
+        button{
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            /* padding: 10px; */
+            color:rgb(183, 113, 23);
+            font-size: 1.2rem;
+            /* font-weight:lighter; */
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            transition: background 0.2s ;
+
+        }
+        button:hover{
+           color: blueviolet;
+        }
+        h1{
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <div class="calculator">
+        <div>
+            <button onclick="
+                calculation+='1';
+                console.log('1');
+                ">1</button>
+            <button onclick="
+            calculation+='2';
+            console.log('2');
+            
+            ">2</button>
+            <button onclick="
+            calculation+='3';
+            console.log('3');
+            ">3</button>
+            <button onclick="
+            calculation+='+';
+            console.log('+');
+            ">+</button>
+        </div>
+        <div>
+            <button onclick="
+                calculation='4';
+                console.log('4');
+                ">4</button>
+            <button onclick ="
+            calculation+='5';
+            console.log('5');
+            ">5</button>
+            <button onclick="
+            calculation+='6';
+            console.log('6');
+            ">6</button>
+            <button onclick ="
+            calculation+='-';
+            console.log('-');
+            ">-</button>
+        </div>
+        <div>
+            <button onclick="
+                calculation+='7';
+                console.log('7');
+                ">7</button>
+            <button onclick ="
+            calculation+='8';
+            console.log('8');
+            ">8</button>
+            <button onclick="
+            calculation+='9';
+            console.log('9');
+            ">9</button>
+            <button onclick="
+            calculation+='*';
+            console.log('*');
+            ">*</button>
+        </div>
+        <div>
+            <button onclick="
+                calculation+='0';
+                console.log('0');
+                ">0</button>
+            <button onclick="
+            calculation+='.';
+            console.log('.');
+            ">.</button>
+            <button  onclick="
+            console.log(eval(calculation));
+            calculation=0;
+            
+            ">=</button>
+            <button onclick="
+            calculation+='/';
+            console.log('/');
+            ">/</button>
+        </div>
+    </div>
+    <script>
+        let calculation=''
+    </script>
+
+    
+</body>
+</html>
